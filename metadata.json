@@ -1,0 +1,6 @@
+{
+  "name": "EcoReport Officer",
+  "description": "Smart city municipal field agent application for ecological and waste management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
